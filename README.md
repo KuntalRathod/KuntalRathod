@@ -1,7 +1,3 @@
-<p align="center">
-<img src="assets/header.svg" alt="Kuntal Rathod, Full-stack Developer, open to SDE-1 and SDE-2 roles" width="900" />
-</p>
-
 <table width="100%">
 <tr>
 <td align="left">
