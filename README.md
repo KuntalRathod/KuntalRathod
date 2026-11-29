@@ -1,3 +1,7 @@
+<p align="center">
+<img src="assets/header.svg" alt="Kuntal Rathod, Full-stack Developer, open to SDE-1 and SDE-2 roles" width="900" />
+</p>
+
 <table width="100%">
 <tr>
 <td align="left">
@@ -16,7 +20,7 @@ I build **full-stack products, financial workflows, and tested business logic** 
 
 **Full-stack Developer at ThinkerSky Technologies** since **February 2025**, building enterprise financial and operational software: multi-currency workflows, reporting and approvals. <br>
 
-**5 products shipped solo**, each built from requirements to a deployed app. Based in **Rajkot**, **open to SDE-1 roles** and to relocating anywhere in **India**.
+**5 products shipped solo**, each built from requirements to a deployed app. Based in **Rajkot**, **open to SDE-1 and SDE-2 roles** and to relocating anywhere in **India**.
 
 ### Tech Stack
 
