@@ -69,4 +69,7 @@ I build **full-stack products, financial workflows, and tested business logic** 
 - Built **FreshKart** - a **MERN grocery platform** with **Stripe checkout**, a guest cart that merges on login, and an admin dashboard with analytics. [Live](https://freshkart-2b3q.onrender.com) · [Code](https://github.com/KuntalRathod/FreshKart)
 - Built **Draftboard** - a **free vector design editor in the browser** with an infinite canvas, layers, undo/redo and **export to SVG, PNG, WEBP and PDF**, with **no account and no uploads**. [Live](https://draftboard-delta.vercel.app) · [Code](https://github.com/KuntalRathod/draftboard)
 - Built **LaunchKit** - an **open-source Next.js SaaS starter** with auth, billing and AI chat already wired. Clone it, edit one config file, deploy. [Live](https://launchkit-topaz.vercel.app) · [Code](https://github.com/KuntalRathod/LaunchKit)
+
+  <a href="https://launchkit-topaz.vercel.app"><img src="assets/launchkit.jpg" alt="LaunchKit landing page" width="720" /></a>
+
 - At **ThinkerSky**, building **multi-currency financial workflows** (forward contracts, MTM calculations, daily accruals, settlements) with transactional integrity and audit logging
