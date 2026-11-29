@@ -16,7 +16,7 @@ I build **full-stack products, financial workflows, and tested business logic** 
 
 **Full-stack Developer at ThinkerSky Technologies** since **February 2025**, building enterprise financial and operational software: multi-currency workflows, reporting and approvals. <br>
 
-**4 products shipped solo**, each built from requirements to a deployed app. Based in **Rajkot**, **open to SDE-1 roles** and to relocating anywhere in **India**.
+**5 products shipped solo**, each built from requirements to a deployed app. Based in **Rajkot**, **open to SDE-1 roles** and to relocating anywhere in **India**.
 
 ### Tech Stack
 
@@ -57,6 +57,7 @@ I build **full-stack products, financial workflows, and tested business logic** 
 
 - Built **[Draftboard](https://github.com/KuntalRathod/draftboard)** - a **free vector design editor in the browser** with an infinite canvas, layers, undo/redo and **export to SVG, PNG, WEBP and PDF**, with **no account and no uploads**
 
+- Built **[LaunchKit](https://github.com/KuntalRathod/LaunchKit)** - an **open-source Next.js SaaS starter** with **auth, billing and an AI chat already wired**: Better Auth, Prisma, tRPC, Polar payments, Arcjet security and Gemini streaming chat, all configured from one file
 - At **ThinkerSky**, building **multi-currency financial workflows** (forward contracts, MTM calculations, daily accruals, settlements) with transactional integrity and audit logging
 
 <div align="center">
@@ -127,7 +128,19 @@ I build **full-stack products, financial workflows, and tested business logic** 
 <a href="https://github.com/KuntalRathod/draftboard">Code</a>
 </td>
 
-<td width="33%"></td>
+<td align="center" width="33%" valign="top">
+<table width="155" cellpadding="3" cellspacing="0" border="0">
+<tr>
+<td bgcolor="#F6F8FA" align="center">
+<a href="https://github.com/KuntalRathod/LaunchKit">
+<img src="https://img.shields.io/badge/LAUNCHKIT-2563EB?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" height="28" alt="LaunchKit">
+</a>
+</td>
+</tr>
+</table>
+<b>Next.js SaaS Starter</b><br>
+<a href="https://github.com/KuntalRathod/LaunchKit">Code</a>
+</td>
 <td width="33%"></td>
 
 </tr>
