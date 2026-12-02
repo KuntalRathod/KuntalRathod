@@ -12,6 +12,8 @@
 </tr>
 </table>
 
+[![@kuntalrathod's contributions as Christmas lights](https://commitlights.e5d.workers.dev/api/lights/kuntalrathod.svg?style=warm&motion=0)](https://commitlights.e5d.workers.dev/?u=kuntalrathod&utm_source=readme&utm_medium=embed&utm_campaign=s1)
+
 I build **full-stack products, financial workflows, and tested business logic** with React, Next.js, Node.js, TypeScript and SQL. <br>
 
 **Full-stack Developer at ThinkerSky Technologies** since **February 2025**, building enterprise financial and operational software: multi-currency workflows, reporting and approvals. <br>
